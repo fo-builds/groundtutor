@@ -1,0 +1,32 @@
+:root {
+  --bg: #0f1420; --panel: #171e2e; --panel2: #1e2740; --line: #2a3550;
+  --text: #e8edf7; --muted: #9aa7bf; --accent: #4f7cff; --good: #34c17e; --warn: #f0b23e; --bad: #e5636c;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--accent); text-decoration: none; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 28px 18px 60px; }
+h1 { font-size: 26px; margin: 0 0 6px; }
+h2 { font-size: 17px; margin: 26px 0 10px; color: var(--muted); font-weight: 600; letter-spacing: .02em; }
+.tag { color: var(--muted); font-size: 13px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 18px; margin-bottom: 14px; }
+.row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+input[type=text], textarea, select, input[type=file] {
+  width: 100%; background: var(--panel2); color: var(--text); border: 1px solid var(--line);
+  border-radius: 8px; padding: 9px 12px; font: inherit; margin: 6px 0;
+}
+textarea { min-height: 120px; resize: vertical; }
+button { background: var(--accent); color: #fff; border: 0; border-radius: 8px; padding: 10px 16px; font: inherit; font-weight: 600; cursor: pointer; }
+button.ghost { background: transparent; border: 1px solid var(--line); color: var(--muted); font-weight: 500; }
+button:disabled { opacity: .5; cursor: default; }
+.matlist a { font-weight: 600; }
+.score { font-size: 22px; font-weight: 700; }
+.q { font-size: 17px; margin: 8px 0; }
+.verdict-correct { color: var(--good); } .verdict-partial { color: var(--warn); } .verdict-wrong { color: var(--bad); }
+.quote { border-left: 3px solid var(--accent); padding: 6px 12px; margin: 10px 0; color: var(--muted); font-style: italic; background: var(--panel2); border-radius: 0 8px 8px 0; }
+.chip { display: inline-block; background: var(--panel2); border: 1px solid var(--line); color: var(--muted); border-radius: 999px; padding: 3px 11px; font-size: 12.5px; margin: 2px 4px 2px 0; }
+.weak { width: 100%; border-collapse: collapse; }
+.weak td { padding: 7px 8px; border-bottom: 1px solid var(--line); }
+.msg { background: var(--panel2); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; margin: 8px 0; }
+.muted { color: var(--muted); }
+.warnbox { background: #3a2b12; border: 1px solid #6b5518; color: #f4d68c; border-radius: 8px; padding: 10px 14px; margin: 10px 0; }
